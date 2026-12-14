@@ -1,0 +1,13 @@
+Feature,Outcome model condition,Fitted mean (u = 0),Fitted mean (u = 1),Conditional indirect estimate [BC 95% CI],Empirical p,pFDR
+Average word length,Factual information,3.873,4.510,"0.637 [0.023, 2.030]",.050,.155
+Average word length,Misinformation,7.581,5.489,"−2.092 [−5.851, −0.609]",.006,.036
+Lexical density,Factual information,3.934,4.213,"0.279 [−0.302, 1.223]",.338,.651
+Lexical density,Misinformation,6.205,6.087,"−0.118 [−2.142, 1.418]",.898,.898
+Clauses per sentence,Factual information,3.957,4.103,"0.146 [−0.149, 0.758]",.380,.651
+Clauses per sentence,Misinformation,6.382,6.342,"−0.040 [−0.693, 0.617]",.846,.898
+Flesch Reading Ease,Factual information,3.871,4.447,"0.576 [0.038, 1.732]",.052,.155
+Flesch Reading Ease,Misinformation,7.472,5.891,"−1.581 [−4.597, −0.477]",.004,.036
+Polarity,Factual information,4.019,4.114,"0.096 [−0.081, 0.498]",.378,.651
+Polarity,Misinformation,6.401,6.521,"0.120 [−0.264, 0.760]",.558,.837
+Subjectivity,Factual information,3.968,3.967,"−0.001 [−0.098, 0.061]",.872,.898
+Subjectivity,Misinformation,6.205,6.230,"0.026 [−0.080, 0.411]",.811,.898

@@ -1,0 +1,3 @@
+Model,Misinformation mean,Factual mean,Rank biserial r [95% CI],pFDR
+sm,0.595,0.682,"-0.372 [-0.412, -0.334]",<.001
+lg,0.592,0.677,"-0.345 [-0.382, -0.307]",<.001

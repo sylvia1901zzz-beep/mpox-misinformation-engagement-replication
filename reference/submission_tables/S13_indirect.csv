@@ -1,0 +1,9 @@
+Outcome,Condition,sm: estimate [BC 95% CI],pFDR,lg: estimate [BC 95% CI],FDR p
+Retweets,Factual,"0.279 [-0.302, 1.223]",.651,"0.154 [-0.397, 1.083]",.872
+Retweets,Misinformation,"-0.118 [-2.142, 1.418]",.898,"-0.254 [-2.314, 1.141]",.872
+Likes,Factual,"1.537 [0.438, 3.550]",.030,"1.103 [0.069, 2.887]",.078
+Likes,Misinformation,"4.896 [1.199, 12.943]",.040,"4.536 [1.009, 12.111]",.0493
+Replies,Factual,"0.113 [-0.001, 0.257]",.182,"0.079 [-0.024, 0.211]",.387
+Replies,Misinformation,"0.170 [-0.100, 0.520]",.494,"0.136 [-0.123, 0.446]",.581
+Retweets (account proxy),Factual,"0.279 [-0.443, 1.387]",.731,"0.154 [-0.540, 1.154]",.887
+Retweets (account proxy),Misinformation,"-0.118 [-2.192, 1.520]",.953,"-0.254 [-2.375, 1.213]",.887
