@@ -1,6 +1,6 @@
 # Mpox misinformation and engagement on X
 
-Replication code for *Distinguishing linguistic differences from engagement associations: Evidence from mpox misinformation on X* (manuscript v1.1).
+Replication code for *Distinguishing linguistic differences from engagement associations: Evidence from mpox misinformation on X*.
 
 The study compares ten linguistic indicators across 3,033 posts and examines their associations with retweets, likes and replies. This repository contains the analysis scripts and aggregate results. **It does not contain individual posts or account records.**
 
