@@ -1,0 +1,7 @@
+method,mis_minus_fact_RTTR,95CI_lower,95CI_upper,p_two_sided,n,notes
+Unadjusted mean difference,0.668406182350167,,,,3033,Descriptive RQ1
+"Primary: group-specific cubic-spline log lexical length, pooled-word standardization",0.09140332536239348,0.06295244838871289,0.11985420233607408,3.0400834150239524e-10,3033,lexical_word_count / clusters
+Supplement: common linear effect of log lexical length,0.1266434830074353,0.09668190737425617,0.15660505864061444,1.1860657322141738e-16,3033,lexical_word_count / clusters
+Supplement: linear-by-group log lexical length,0.11571933913163099,0.08633626545902635,0.14510241280423564,1.1731505855379865e-14,3033,lexical_word_count / clusters
+Fixed lexical-word-count FE with group indicator,0.10677036148454278,0.07864254053781315,0.13489818243127238,1.008188326283034e-13,3016,lexical_word_count / clusters
+Direct pooled lexical-length standardization (each group has >=5 tweets/length),0.09482633147467909,,,,2986,lexical_word_count / clusters
