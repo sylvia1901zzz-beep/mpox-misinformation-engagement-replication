@@ -1,0 +1,32 @@
+{
+  "input_filename": null,
+  "excel_sheet_name": 0,
+  "label_column": "information_type",
+  "misinformation_values": [
+    1,
+    "1",
+    "misinformation",
+    "fake",
+    "false"
+  ],
+  "factual_values": [
+    0,
+    "0",
+    "factual",
+    "factual information",
+    "good information",
+    "good_information",
+    "real",
+    "true"
+  ],
+  "analysis_keep_column": "analysis_keep_preliminary",
+  "text_raw_column": "text_raw",
+  "text_lexical_column": "text_lexical",
+  "text_syntax_column": "text_syntax",
+  "text_sentiment_column": "text_sentiment",
+  "spacy_model": "en_core_web_sm",
+  "batch_size": 64,
+  "n_process": 1,
+  "fdr_alpha": 0.05,
+  "include_raw_text_in_output": true
+}
