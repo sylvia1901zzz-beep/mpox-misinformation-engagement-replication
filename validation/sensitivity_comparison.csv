@@ -1,0 +1,67 @@
+analysis,model,max_estimate_or_ci_delta,tolerance,q_delta,FDR_decision_changed
+Rank comparison,sm,0.00044298209682608336,0.005,0.0,False
+Adjusted: Unadjusted,sm,0.00038288731517899244,0.00051,0.0,False
+Adjusted: Account/post adjustment,sm,0.0004744341275544975,0.00051,0.0,False
+Adjusted: Account/post + length,sm,0.00047032706793929957,0.00051,0.0,False
+Adjusted: Account/post + proxy flags,sm,0.00046460701064920257,0.00051,0.0,False
+common: like_count Core,sm,0.0005233769099185492,0.02,5.7502584837999934e-05,False
+common: reply_count Core,sm,0.0002272167735455355,0.02,8.531588476100305e-05,False
+common: retweet_count Core,sm,0.0002883857277166113,0.02,0.00015730180035322672,False
+common: retweet_count Length_adjusted,sm,0.00020416603539952227,0.02,0.0004637646327593,False
+common: like_count Length_adjusted,sm,0.00035891351965455787,0.02,0.000630707529064578,False
+common: reply_count Length_adjusted,sm,0.0005952614021194069,0.02,0.0005612261295188103,False
+common: retweet_count Platform_adjusted,sm,0.0013092121060931383,0.02,0.0008211021334881066,False
+common: like_count Platform_adjusted,sm,0.0004265395262457172,0.02,0.003905267172486293,False
+common: reply_count Platform_adjusted,sm,0.000489034795019494,0.02,0.00133621133901074,False
+Factual like slope,sm,0.0005240160447272935,0.02,0.0003611336449164011,False
+interactions: like_count Core,sm,0.0008517516854803509,0.02,0.003500438038555931,False
+interactions: reply_count Core,sm,0.0007111418699876637,0.02,0.001242592101283413,False
+interactions: retweet_count Core,sm,0.00038012596222880557,0.02,0.0011793632101371188,False
+interactions: like_count Length_adjusted,sm,0.0007142757439335679,0.02,0.0017761981535080462,False
+interactions: reply_count Length_adjusted,sm,0.0001436100455891598,0.02,0.000985411583439677,False
+interactions: retweet_count Length_adjusted,sm,0.0009929819475676949,0.02,0.00021270535372130972,False
+interactions: like_count Platform_adjusted,sm,0.000846750477008329,0.02,0.0007108925889550699,False
+interactions: reply_count Platform_adjusted,sm,0.000674196845272701,0.02,0.0015330953905431377,False
+interactions: retweet_count Platform_adjusted,sm,0.0005112914120699585,0.02,0.0020679839344308615,False
+account_interactions: retweet_count Core,sm,0.0002932247870555127,0.02,0.0011567961015811479,False
+Indirect: Retweets Factual,sm,0.0032719033323189706,0.005,0.00029831176621819555,False
+Indirect: Retweets Misinformation,sm,0.00026535534874008726,0.005,0.00022035592881419763,False
+Indirect: Likes Factual,sm,0.0005604936120913173,0.005,5.99880023999938e-06,False
+Indirect: Likes Misinformation,sm,0.0006114997361539309,0.005,7.998400320001486e-06,False
+Indirect: Replies Factual,sm,0.0003470141691719053,0.005,0.0003635272945408108,False
+Indirect: Replies Misinformation,sm,0.0003880538701888925,0.005,0.0004987002599481927,False
+Indirect: Retweets (account proxy) Factual,sm,0.00042609683072558635,0.005,0.00017473648127519503,False
+Indirect: Retweets (account proxy) Misinformation,sm,0.00042606464090821916,0.005,0.00039052189562072126,False
+Rank comparison,lg,0.0021065035941617016,0.005,0.0,False
+Adjusted: Unadjusted,lg,0.0004394161269229979,0.00051,0.0,False
+Adjusted: Account/post adjustment,lg,0.0004442906931942034,0.00051,0.0,False
+Adjusted: Account/post + length,lg,0.0002275456058155982,0.00051,0.0,False
+Adjusted: Account/post + proxy flags,lg,0.0002992066970417956,0.00051,0.0,False
+common: like_count Core,lg,0.00039509089011191545,0.02,0.0003458162922226997,False
+common: reply_count Core,lg,0.0004666679898586157,0.02,2.0994381330491363e-05,False
+common: retweet_count Core,lg,0.0003647404516320396,0.02,0.00015730180035322672,False
+common: retweet_count Length_adjusted,lg,0.00012651752904835334,0.02,3.567488787410006e-05,False
+common: like_count Length_adjusted,lg,0.0003019705037200504,0.02,5.627979676992023e-05,False
+common: reply_count Length_adjusted,lg,0.0004201661555200964,0.02,0.00022656554411870644,False
+common: retweet_count Platform_adjusted,lg,0.00046343566142481585,0.02,0.00011478051139970219,False
+common: like_count Platform_adjusted,lg,0.00045573573944346357,0.02,0.00046217732249820287,False
+common: reply_count Platform_adjusted,lg,0.0004426220778890322,0.02,0.0004520931274801798,False
+Factual like slope,lg,0.00045144818760545213,0.02,0.0009872454463143998,False
+interactions: like_count Core,lg,0.00046154169135514955,0.02,0.0005259950490222876,False
+interactions: reply_count Core,lg,0.00046033761166575093,0.02,0.0022260321486987644,False
+interactions: retweet_count Core,lg,0.00028684028531300587,0.02,0.0011793632101371188,False
+interactions: like_count Length_adjusted,lg,0.0005243881572596365,0.02,0.00019233202021629037,False
+interactions: reply_count Length_adjusted,lg,0.00033900482106286045,0.02,0.00013423856826577651,False
+interactions: retweet_count Length_adjusted,lg,0.00027312765425546726,0.02,0.00021270535372130972,False
+interactions: like_count Platform_adjusted,lg,0.00026732694102804544,0.02,0.00164439242578851,False
+interactions: reply_count Platform_adjusted,lg,0.0004426460360563711,0.02,0.0015330953905431377,False
+interactions: retweet_count Platform_adjusted,lg,0.0004657450516512007,0.02,0.0017022396153631991,False
+account_interactions: retweet_count Core,lg,0.0005387233443262529,0.02,0.0011567961015811479,False
+Indirect: Retweets Factual,lg,0.00023614698089949315,0.005,0.00022555488902220588,False
+Indirect: Retweets Misinformation,lg,0.00038738824340289746,0.005,0.00022555488902220588,False
+Indirect: Likes Factual,lg,0.0003667987429933073,0.005,0.00038432313537280216,False
+Indirect: Likes Misinformation,lg,0.0001812246736410117,0.005,2.346863960530493e-05,False
+Indirect: Replies Factual,lg,0.00024665633509890483,0.005,0.00035110120832976266,False
+Indirect: Replies Misinformation,lg,0.0005110771526153912,0.005,0.00048370325934821157,False
+Indirect: Retweets (account proxy) Factual,lg,0.00031244015523101965,0.005,0.00013737252549494983,False
+Indirect: Retweets (account proxy) Misinformation,lg,0.00031106576623018967,0.005,0.00013737252549494983,False

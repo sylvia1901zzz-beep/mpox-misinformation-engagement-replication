@@ -1,0 +1,37 @@
+{
+  "n": 3033,
+  "misinformation": 1069,
+  "text_clusters": 2397,
+  "account_proxy_clusters": 2266,
+  "multi_post_clusters": 311,
+  "posts_in_multi_post_clusters": 1078,
+  "largest_proxy_cluster": 23,
+  "word_length_FRE_pearson": -0.7947697315540375,
+  "RTTR": {
+    "raw_difference": 0.668406182350167,
+    "length_pearson": 0.9354827827212695,
+    "length_spearman": 0.961767977193486,
+    "length_only_R2": 0.9135003078401349,
+    "spline": {
+      "estimate": 0.09140332536237497,
+      "se": 0.014516020293251958,
+      "lo": 0.06295244838874858,
+      "hi": 0.11985420233600136,
+      "p": 3.0400834148103924e-10
+    },
+    "attenuation_fraction": 0.8632518253481829,
+    "fixed_length": {
+      "estimate": 0.10677036148453833,
+      "se": 0.014351192760989066,
+      "lo": 0.07864254053780782,
+      "hi": 0.13489818243126883,
+      "p": 1.0081883262856109e-13
+    }
+  },
+  "S14": {
+    "n": 120,
+    "agreement_n": 91,
+    "agreement": 0.7583333333333333,
+    "cohen_kappa": 0.6567708847026335
+  }
+}
