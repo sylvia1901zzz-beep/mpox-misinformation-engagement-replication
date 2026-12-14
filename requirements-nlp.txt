@@ -1,0 +1,13 @@
+# The main extraction versions documented in manuscript v1.1.
+spacy==3.8.14
+textblob==0.20.0
+textstat==0.7.13
+# Other dependencies required by the archived extraction/estimator scripts.
+# Original exact versions for these dependencies were not recoverable.
+numpy>=1.26,<3
+pandas>=2.2,<3
+scipy>=1.12,<2
+statsmodels>=0.14,<1
+patsy>=0.5,<2
+openpyxl>=3.1,<4
+tqdm>=4.66,<5

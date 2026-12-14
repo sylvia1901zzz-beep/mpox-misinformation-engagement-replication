@@ -1,0 +1,3 @@
+# Historical paired pipeline comparison; install both English pipelines separately.
+spacy==3.8.11
+-r requirements-estimator.txt
